@@ -1,0 +1,25 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+    <test name="Test1">
+
+        <groups>
+            <run>
+                <include name="sanity"/>
+                <exclude name="regression"/>
+            </run>
+        </groups>
+
+        <classes>
+            <class name="com.learning.grouping.LogInTests"/>
+            <class name="com.learning.grouping.SignUpTests"/>
+            <class name="com.learning.grouping.PaymentTests"/>
+        </classes>
+    </test>
+
+<!--    <test name="Test2">-->
+<!--        <classes>-->
+<!--            <class name="com.learning.TC005_AfterTestDemo"/>-->
+<!--            <class name="com.learning.TC003_BeforeTestDemo"/>-->
+<!--        </classes>-->
+<!--    </test>-->
+</suite>
